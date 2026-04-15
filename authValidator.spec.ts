@@ -1,5 +1,5 @@
-import { validateUsername } from './authValidator';
-import { validatePassword } from './authValidator';
+import { validateUsername } from '../lib/authValidator';
+import { validatePassword } from '../lib/authValidator';
 
 describe('Auth Validator', () => {
     it('should validate a valid username with at least 8 alphanumeric characters', () => {
