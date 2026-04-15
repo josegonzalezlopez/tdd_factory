@@ -8,7 +8,7 @@ describe('Auth Validator', () => {
     });
 
     it('should validate a valid password with at least 12 complex characters', () => {
-        const result = validatePassword('password1234567890!');
+        const result = validatePassword('Password1234567890!');
         expect(result).toBe(true);
     });
 
