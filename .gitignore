@@ -1,19 +1,10 @@
 # Dependencias
 node_modules/
 
-# Aider (Metadata, Cache e Historial)
-.aider.tags.cache.*
-.aider.chat.history.md
-.aider.input.history
-
-# Si querés que otros vean tus reglas TDD, NO ignores este:
-# .aider.instructions.md 
-
-# Si tu .aider.conf.yml tiene rutas locales, mejor ignorarlo:
-.aider.conf.yml
+# Build
+dist/
 
 # Archivos de sistema / IDE
 .DS_Store
 .vscode/
-dist/
 *.log
